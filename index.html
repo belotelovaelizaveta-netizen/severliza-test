@@ -333,9 +333,9 @@ body.site-ready>main{visibility:visible}
         #personal { min-height: 0 !important; padding-bottom: clamp(260px, 25vw, 380px) !important; }
         #personal .scrap-grid {
           display: grid !important;
-          grid-template-columns: repeat(2, minmax(0, 1fr));
+          grid-template-columns: repeat(3, minmax(0, 1fr));
           gap: 25px;
-          width: min(66%, 740px);
+          width: min(86%, 1040px);
           min-height: 0 !important;
           height: auto !important;
           margin: 45px auto 0 !important;
@@ -348,6 +348,11 @@ body.site-ready>main{visibility:visible}
           margin: 0 !important;
           z-index: 9;
         }
+        #personal .scrap-4 { min-width: 0; padding-right: 22px !important; }
+        #personal .adult-inline { position: relative !important; inset: auto !important; max-width: 100%; }
+      }
+      @media (min-width: 801px) and (max-width: 1000px) {
+        #personal .scrap-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
       }
     </style>
   </head>
@@ -606,9 +611,39 @@ body.site-ready>main{visibility:visible}
             Пью чёрный кофе 24/7, на каждой сессии вы увидите меня с чашкой эспрессо/американо.
           </article>
           <article class="scrap scrap-2">
+            Очень много читаю, и сама пишу книгу сейчас
+          </article>
+          <article class="scrap scrap-3">LGBTQ+ friendly.</article>
+          <article class="scrap scrap-4">
+            Friendly к людям из adult-индустрии.<span
+              class="adult-inline"
+              aria-hidden="true"
+              ><img loading="lazy" fetchpriority="low" decoding="async"
+                class="sticker"
+                src="/assets/webcam.png"
+                alt=""
+                aria-hidden="true" /><img loading="lazy" fetchpriority="low" decoding="async"
+                class="sticker"
+                src="/assets/onlyfans.png"
+                alt=""
+                aria-hidden="true"
+            /></span>
+          </article>
+          <article class="scrap scrap-5">
             Восстанавливаюсь во время прогулок в одиночестве.
           </article>
-          <article class="scrap scrap-3">Обожаю всех котов в мире.</article>
+          <article class="scrap scrap-6">Обожаю всех котов в мире.</article>
+          <article class="scrap scrap-7">
+            Хотела стать психологом с 14 лет.
+          </article>
+          <article class="scrap scrap-8">
+            Была замужем, пережила развод, и сейчас снова в длительных и крепких
+            отношениях!
+          </article>
+          <article class="scrap scrap-9">
+            Не очень талантлива в творчестве, но тем не менее обожаю делать
+            всякие штуки руками: рисую, вяжу, вышиваю
+          </article>
           <article class="scrap scrap-parachute">Прыгала с парашютом.</article>
         </div>
         <img loading="lazy" fetchpriority="low" decoding="async"
