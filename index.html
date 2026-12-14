@@ -35,7 +35,6 @@
         "jobTitle": "Психолог",
         "url": "https://severliza.ru/",
         "sameAs": [
-          "https://t.me/lizasever",
           "https://www.youtube.com/@lizzasever"
         ]
       }
@@ -328,6 +327,29 @@ body.site-ready>main{visibility:visible}
         }
       }
     </style>
+    <style>
+      .scrap-parachute { background: var(--blue); transform: rotate(3deg); }
+      @media (min-width: 801px) {
+        #personal { min-height: 0 !important; padding-bottom: clamp(260px, 25vw, 380px) !important; }
+        #personal .scrap-grid {
+          display: grid !important;
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+          gap: 25px;
+          width: min(66%, 740px);
+          min-height: 0 !important;
+          height: auto !important;
+          margin: 45px auto 0 !important;
+        }
+        #personal .scrap {
+          position: relative !important;
+          inset: auto !important;
+          width: auto !important;
+          max-width: none !important;
+          margin: 0 !important;
+          z-index: 9;
+        }
+      }
+    </style>
   </head>
   <body class="is-loading">
     <div class="site-preloader" role="status" aria-live="polite">
@@ -395,7 +417,7 @@ body.site-ready>main{visibility:visible}
         <nav class="hero-nav" aria-label="Навигация">
           <a href="#about">встречи</a><a href="/lectures/">лекции</a
           ><a href="#education">образование</a
-          ><a href="#personal">обо мне</a><a href="#inspiration">вдохновение</a
+          ><a href="#personal">обо мне</a
           ><a href="#approach">терапия</a><a href="#requests">запросы</a
           ><a href="#experience">опыт</a><a href="#format">стоимость</a
           ><a href="#booking">запись</a><a href="#contacts">контакты</a>
@@ -505,7 +527,7 @@ body.site-ready>main{visibility:visible}
           <p class="education-intro">
             Коротко об образовании и подходах, которые я использую в работе:<br />
             <strong
-              >ВШЭ → МИП = психоанализ, КПТ, ЛОРП, EMDR, телесная
+              >ВШЭ → МИП = психодинамический подход, КПТ, ACT, EMDR, телесная
               психотерапия, системная семейная терапия.</strong
             >
           </p>
@@ -514,7 +536,6 @@ body.site-ready>main{visibility:visible}
             <article>
               <h3>Высшее психологическое образование</h3>
               <p>НИУ Высшая школа экономики — бакалавр-психолог, 2016</p>
-              <p>Московский Институт Психоанализа — магистр психологии, 2018</p>
             </article>
             <article>
               <h3>Дополнительное профессиональное образование</h3>
@@ -582,43 +603,13 @@ body.site-ready>main{visibility:visible}
         </div>
         <div class="scrap-grid">
           <article class="scrap scrap-1">
-            Обожаю черный-черный американо, интересно, почему нельзя было просто
-            поговорить со мной словами через рот? (мемы тоже люблю)
+            Пью чёрный кофе 24/7, на каждой сессии вы увидите меня с чашкой эспрессо/американо.
           </article>
           <article class="scrap scrap-2">
-            Очень много читаю, и сама пишу книгу сейчас
+            Восстанавливаюсь во время прогулок в одиночестве.
           </article>
-          <article class="scrap scrap-3">LGBTQ+ friendly.</article>
-          <article class="scrap scrap-4">
-            Friendly к людям из adult-индустрии.<span
-              class="adult-inline"
-              aria-hidden="true"
-              ><img loading="lazy" fetchpriority="low" decoding="async"
-                class="sticker"
-                src="/assets/webcam.png"
-                alt=""
-                aria-hidden="true" /><img loading="lazy" fetchpriority="low" decoding="async"
-                class="sticker"
-                src="/assets/onlyfans.png"
-                alt=""
-                aria-hidden="true"
-            /></span>
-          </article>
-          <article class="scrap scrap-5">
-            Люблю гулять одна — тысяч на 10–15 шагов.
-          </article>
-          <article class="scrap scrap-6">Обожаю черных и рыжих котов.</article>
-          <article class="scrap scrap-7">
-            Хотела стать психологом с 14 лет.
-          </article>
-          <article class="scrap scrap-8">
-            Была замужем, пережила развод, и сейчас снова в длительных и крепких
-            отношениях!
-          </article>
-          <article class="scrap scrap-9">
-            Не очень талантлива в творчестве, но тем не менее обожаю делать
-            всякие штуки руками: рисую, вяжу, вышиваю
-          </article>
+          <article class="scrap scrap-3">Обожаю всех котов в мире.</article>
+          <article class="scrap scrap-parachute">Прыгала с парашютом.</article>
         </div>
         <img loading="lazy" fetchpriority="low" decoding="async"
           class="sticker human-coffee"
@@ -654,82 +645,6 @@ body.site-ready>main{visibility:visible}
         /><img loading="lazy" fetchpriority="low" decoding="async"
           class="sticker human-people extra-collage"
           src="/assets/women-bed.png"
-          alt=""
-          aria-hidden="true"
-        />
-      </section>
-      <section class="inspiration sheet" id="inspiration">
-        <div class="copy">
-          <h2>Что меня <span class="doodle-title">вдохновляет</span></h2>
-        </div>
-        <div class="personal-photo personal-two">
-          <img loading="lazy" fetchpriority="low" decoding="async" src="/assets/liza-personal-2.jpg" alt="Елизавета Север" />
-        </div>
-        <div class="inspiration-cloud">
-          <span class="cloud c1">когда дома есть большая библиотека</span
-          ><span class="cloud c2"
-            >мягкий утренний свет в квартире</span
-          ><span class="cloud c3">работать дома, пока идет дождь или снег</span
-          ><span class="cloud c4">красивые вещи вокруг меня</span
-          ><span class="cloud c5">жизнь на природе</span
-          ><span class="cloud c6">поездки на море</span
-          ><span class="cloud c7"
-            >архитектура Венеции (еще бы там не воняло так сильно, эх)</span
-          ><span class="cloud c8">современные технологии</span
-          ><span class="cloud c9"
-            >длинные философские разговоры в 5 утра на кухне</span
-          ><span class="cloud c10">Новый год и все, что с ним связано</span>
-        </div>
-        <img loading="lazy" fetchpriority="low" decoding="async"
-          class="sticker insp-book"
-          src="/assets/botanical-book.png"
-          alt=""
-          aria-hidden="true"
-        /><img loading="lazy" fetchpriority="low" decoding="async"
-          class="sticker insp-flowers"
-          src="/assets/flowers.png"
-          alt=""
-          aria-hidden="true"
-        /><img loading="lazy" fetchpriority="low" decoding="async"
-          class="sticker insp-reading"
-          src="/assets/cat-reading.png"
-          alt=""
-          aria-hidden="true"
-        /><img loading="lazy" fetchpriority="low" decoding="async"
-          class="sticker insp-needs extra-collage"
-          src="/assets/needs.png"
-          alt=""
-          aria-hidden="true"
-        /><img loading="lazy" fetchpriority="low" decoding="async"
-          class="sticker insp-music extra-collage"
-          src="/assets/plant-music.png"
-          alt=""
-          aria-hidden="true"
-        />
-        <div class="newyear-photo extra-collage">
-          <img loading="lazy" fetchpriority="low" decoding="async"
-            src="/assets/work-newyear.jpg"
-            alt="Новогоднее рабочее место"
-          /><span>Новый год!</span>
-        </div>
-        <img loading="lazy" fetchpriority="low" decoding="async"
-          class="sticker inspiration-christmas-cat extra-collage"
-          src="/assets/christmas-cat.png"
-          alt=""
-          aria-hidden="true"
-        /><img loading="lazy" fetchpriority="low" decoding="async"
-          class="sticker inspiration-grinch extra-collage"
-          src="/assets/grinch.png"
-          alt=""
-          aria-hidden="true"
-        /><img loading="lazy" fetchpriority="low" decoding="async"
-          class="sticker inspiration-morning extra-collage"
-          src="/assets/five-fifty-four.jpg"
-          alt=""
-          aria-hidden="true"
-        /><img loading="lazy" fetchpriority="low" decoding="async"
-          class="sticker inspiration-window extra-collage"
-          src="/assets/cozy-window.jpg"
           alt=""
           aria-hidden="true"
         />
@@ -812,7 +727,7 @@ body.site-ready>main{visibility:visible}
           </p>
           <a
             class="underlink"
-            href="https://t.me/lizasever?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F%20%D0%BD%D0%B0%20%D0%BA%D0%BE%D0%BD%D1%81%D1%83%D0%BB%D1%8C%D1%82%D0%B0%D1%86%D0%B8%D1%8E."
+            href="https://t.me/whyfreud?direct"
             target="_blank"
             rel="noreferrer"
             >уточнить в Telegram →</a
@@ -864,11 +779,11 @@ body.site-ready>main{visibility:visible}
         </div>
         <div class="experience-stack">
           <div><b>01</b>два года работала HR в Danone</div>
-          <div><b>02</b>проводила и провожу корпоративные тренинги</div>
+          <div><b>02</b>участвую в проведении корпоративных тренингов</div>
           <div><b>03</b>работала в психиатрической клинике</div>
           <div><b>04</b>инициировала развод после 7 лет отношений</div>
-          <div><b>05</b>ушла из найма в работу на себя в 2020 году</div>
-          <div><b>06</b>пережила клиническую депрессию и выход из нее</div>
+          <div><b>05</b>ушла из найма в работу на себя в 2020 году (а до этого совмещала с консультированием два года)</div>
+          <div><b>06</b>пережила клиническую депрессию</div>
         </div>
         <img loading="lazy" fetchpriority="low" decoding="async"
           class="sticker experience-typewriter"
@@ -909,7 +824,6 @@ body.site-ready>main{visibility:visible}
               src="/assets/event-photo.jpg"
               alt="Архивное фото с мероприятия"
             />
-            <figcaption>мероприятие</figcaption>
           </figure>
         </div>
       </section>
@@ -969,7 +883,8 @@ body.site-ready>main{visibility:visible}
             >
             Запись доступна не позднее чем за 24 часа. Для очной встречи или
             парной консультации оставьте заявку ниже или напишите мне в
-            Telegram. Для онлайн-встречи эти способы тоже подходят.
+            <a href="https://t.me/whyfreud?direct" target="_blank" rel="noreferrer">Telegram</a>.
+            Для онлайн-встречи эти способы тоже подходят.
           </p>
         </div>
         <a
@@ -1058,7 +973,7 @@ body.site-ready>main{visibility:visible}
         </div>
         <div class="link-list">
           <a
-            href="https://t.me/lizasever?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F%20%D0%BD%D0%B0%20%D0%BA%D0%BE%D0%BD%D1%81%D1%83%D0%BB%D1%8C%D1%82%D0%B0%D1%86%D0%B8%D1%8E."
+            href="https://t.me/whyfreud?direct"
             target="_blank"
             rel="noreferrer"
             >Telegram ↗</a
@@ -1067,11 +982,6 @@ body.site-ready>main{visibility:visible}
             target="_blank"
             rel="noreferrer"
             >YouTube ↗</a
-          ><a
-            href="https://vk.ru/club241209040"
-            target="_blank"
-            rel="noreferrer"
-            >ВКонтакте ↗</a
           ><a
             href="https://www.tiktok.com/@lizasever?_r=1&amp;_t=ZG-99YxJOTxJ6f"
             target="_blank"
@@ -1082,11 +992,6 @@ body.site-ready>main{visibility:visible}
             target="_blank"
             rel="noreferrer"
             >Подкаст на Яндекс Музыке ↗</a
-          ><a
-            href="https://chatgpt.com/g/g-688e60c364fc81919e2814af50164eea-spetsialist-dlia-dushi"
-            target="_blank"
-            rel="noreferrer"
-            >ИИ-психолог ↗</a
           >
         </div>
         <img loading="lazy" fetchpriority="low" decoding="async"
@@ -1110,7 +1015,7 @@ body.site-ready>main{visibility:visible}
         <h2>Елизавета <span class="doodle-title">Север</span></h2>
         <a
           class="footer-contact"
-          href="https://t.me/lizasever?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F%20%D0%BD%D0%B0%20%D0%BA%D0%BE%D0%BD%D1%81%D1%83%D0%BB%D1%8C%D1%82%D0%B0%D1%86%D0%B8%D1%8E."
+          href="https://t.me/whyfreud?direct"
           target="_blank"
           rel="noreferrer"
           >написать в Telegram →</a
