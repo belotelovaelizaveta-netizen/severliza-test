@@ -76,7 +76,7 @@
     } catch (_) {
       status.className = "form-status form-error";
       status.innerHTML =
-        'Не получилось отправить. Напишите мне <a href="https://t.me/lizasever">в Telegram</a>.';
+        'Не получилось отправить. Напишите мне <a href="https://t.me/whyfreud?direct">в Telegram</a>.';
     } finally {
       submit.disabled = false;
     }
